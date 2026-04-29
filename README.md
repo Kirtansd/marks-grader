@@ -5,5 +5,6 @@ This Python project takes percentage input and classifies it into:
 - First Class
 - Second Class
 - Pass
+- Fail
 
 Built using Python.
