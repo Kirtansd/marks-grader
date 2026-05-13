@@ -4,7 +4,7 @@
 # In[1]:
 
 
-marks=int(input("Enter your overall 10th percentage:- "))
+marks=float(input("Enter your overall 10th percentage:- "))
 if marks<=100 and marks>=75:
     print("Distinction")
 elif marks<75 and marks>=60:
